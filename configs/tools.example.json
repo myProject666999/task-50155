@@ -1,0 +1,20 @@
+{
+  "default_timeout_ms": 30000,
+  "platform_framing": "line",
+  "tools": [
+    {
+      "name": "calculator",
+      "command": "/usr/bin/python3",
+      "args": ["/opt/tools/calculator.py"],
+      "framing": "line",
+      "timeout_ms": 5000
+    },
+    {
+      "name": "lsp-like",
+      "command": "/opt/tools/lsp-tool",
+      "args": [],
+      "framing": "content-length",
+      "timeout_ms": 15000
+    }
+  ]
+}
